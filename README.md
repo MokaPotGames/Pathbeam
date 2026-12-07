@@ -19,6 +19,17 @@ Pathbeam isn't code-signed yet, so Windows may say it protected your PC from an 
 
 Windows 10 (version 1809 or later) or Windows 11, 64-bit.
 
+### From the command line
+
+Each of these installs the same `Pathbeam.exe` from these releases, checked against its SHA-256. Any of them can update a Pathbeam installed another way.
+
+| | |
+|---|---|
+| PowerShell | `irm https://pathbeam.app/install.ps1 \| iex` |
+| winget | `winget install Pathbeam.Pathbeam` |
+| Scoop | `scoop bucket add pathbeam https://github.com/MokaPotGames/Pathbeam`<br>`scoop install pathbeam` |
+| Chocolatey | `choco install pathbeam` |
+
 ## Themes
 
 Browse and download community themes, or share your own, at [MokaPotGames/pathbeam-themes](https://github.com/MokaPotGames/pathbeam-themes). Custom themes need [Pathbeam Pro](https://pathbeam.app/pro/).
