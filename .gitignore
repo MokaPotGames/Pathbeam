@@ -1,0 +1,6 @@
+# Pathbeam's builds go in GitHub Releases, never in this repository.
+*.exe
+*.msix
+*.msixbundle
+*.zip
+*.pdb
