@@ -19,6 +19,10 @@ Pathbeam isn't code-signed yet, so Windows may say it protected your PC from an 
 
 Windows 10 (version 1809 or later) or Windows 11, 64-bit.
 
+## Themes
+
+Browse and download community themes, or share your own, at [MokaPotGames/pathbeam-themes](https://github.com/MokaPotGames/pathbeam-themes). Custom themes need [Pathbeam Pro](https://pathbeam.app/pro/).
+
 ## Help
 
 This repository doesn't take issues. For help or feedback, email [support@pathbeam.app](mailto:support@pathbeam.app) or visit [pathbeam.app](https://pathbeam.app).
