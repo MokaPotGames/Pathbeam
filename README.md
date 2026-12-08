@@ -42,4 +42,4 @@ This repository doesn't take issues. For help or feedback, email [support@pathbe
 
 Pathbeam is proprietary software, free to download and use under its [terms](https://pathbeam.app/legal/terms/). See also the [privacy policy](https://pathbeam.app/legal/privacy/).
 
-Copyright © 2026 Pathbeam
+Pathbeam © 2026 Moka Pot Games
