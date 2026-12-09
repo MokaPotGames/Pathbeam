@@ -61,6 +61,8 @@ Like any app: Windows Settings → Apps → Installed apps → Pathbeam → Unin
 
 ## Issues and help
 
+The [help pages](docs/README.md) explain everything Pathbeam does, from your first search to themes and Pathbeam Pro.
+
 Found a bug, have an idea, or spotted a bad translation? [Open an issue](../../issues/new/choose); [how to report one](.github/CONTRIBUTING.md) explains the forms and labels. Please search the existing issues first, and don't post anything private. For private questions, licences and payments, email [support@pathbeam.app](mailto:support@pathbeam.app). For security problems, see [SECURITY.md](SECURITY.md).
 
 ## Themes
