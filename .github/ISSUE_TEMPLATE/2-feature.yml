@@ -1,0 +1,35 @@
+name: Feature request
+description: An idea for something Pathbeam could do.
+labels: [feature]
+body:
+  - type: markdown
+    attributes:
+      value: Please search the [existing issues](https://github.com/MokaPotGames/Pathbeam/issues?q=is%3Aissue) first. If someone has asked already, add a 👍 to theirs; that's how we see what people want most.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Pathbeam to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would you use it?
+      description: What you're doing when you'd need it, and how you manage without it today.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Pathbeam?
+      options:
+        - Search and results
+        - Plain-language (AI) search
+        - Search inside files
+        - File Explorer, the desktop or Open and Save dialogs
+        - Folder menu (middle-click)
+        - Commands and windows (> and <)
+        - Themes and appearance
+        - Settings
+        - Integrated apps (Pro)
+        - AI assistants (MCP)
+        - Installing and updating
+        - Something new

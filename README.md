@@ -2,11 +2,23 @@
   <img src="images/banner.png" width="100%" alt="Pathbeam: search files, folders and apps">
 </p>
 
-## About this repository
+**Pathbeam is a free search bar for Windows 10 and 11.** It finds any file, folder or app on your PC as you type, and understands searches in plain language with a small AI model that runs on your PC. Nothing leaves your computer: no account, no telemetry, no internet needed.
 
-This repository hosts the public releases of [Pathbeam](https://pathbeam.app), the search bar for Windows that finds any file, folder or app as you type.
+This repository hosts Pathbeam's releases, and takes bug reports and feature requests. Pathbeam is closed-source software: this repository **does not** contain its source code.
 
-Pathbeam is closed-source software. This repository **does not** contain its source code.
+## What it does
+
+- **Instant search** across every drive, from the first run: files, folders, apps and browser bookmarks.
+- **Plain-language search:** "PDFs I changed last week" or "satellite images over 100 MB" become real filters, offline, in nine languages.
+- **Filters, tags and saved searches:** `size:>1gb`, `ext:pdf`, `modified:week`, `tag:travel`. Save a search with Ctrl+S and it runs afresh each time.
+- **Search inside files**, once you turn it on: documents, PDFs and Office files, and with Windows' text recognition, screenshots and scans.
+- **Works where you are:** type in a File Explorer folder to search it, Open and Save dialogs follow your Explorer folder, and a middle-click in a folder opens a menu of favorites, recent folders and commands.
+- **Commands and windows:** type `>` for commands, such as a new folder or PowerShell in the folder you're in, and `<` to switch to an open window.
+- **AI assistants:** Pathbeam's MCP server lets Claude, ChatGPT, Cursor, VS Code and other assistants search your PC in one call. Off until you turn it on.
+- **Themes:** Light, Dark or follow Windows. With Pathbeam Pro, custom themes: your own colours, font, and a picture or looping video behind the search window.
+- **Pathbeam Pro**, a one-time purchase, adds custom themes, integration with Directory Opus, Total Commander, XYplorer, Files, WinSCP, Unity, Godot and Unreal Engine, and commercial use.
+
+More at [pathbeam.app](https://pathbeam.app).
 
 ## Download
 
@@ -30,13 +42,30 @@ Each of these installs the same `Pathbeam.exe` from these releases, checked agai
 | Scoop | `scoop bucket add pathbeam https://github.com/MokaPotGames/Pathbeam`<br>`scoop install pathbeam` |
 | Chocolatey | `choco install pathbeam` |
 
+## Questions
+
+**Is Pathbeam free?**
+Yes, for personal, non-commercial use. Commercial use, including use within a business or for paid work, needs a [Pathbeam Pro](https://pathbeam.app/pro/) licence for each user.
+
+**Does it send anything over the internet?**
+No. Pathbeam makes no network requests. Its index and settings stay on your PC, in `%LOCALAPPDATA%\Pathbeam`, and the AI model runs offline.
+
+**Does it need administrator rights?**
+No. It installs just for you, with no service and no shell extension.
+
+**Can the Windows key open it?**
+Yes. Turn on **Open search with the Windows key** in Settings → General. Shortcuts such as Win+E still work.
+
+**How do I uninstall it?**
+Like any app: Windows Settings → Apps → Installed apps → Pathbeam → Uninstall.
+
+## Issues and help
+
+Found a bug, have an idea, or spotted a bad translation? [Open an issue](../../issues/new/choose); [how to report one](.github/CONTRIBUTING.md) explains the forms and labels. Please search the existing issues first, and don't post anything private. For private questions, licences and payments, email [support@pathbeam.app](mailto:support@pathbeam.app). For security problems, see [SECURITY.md](SECURITY.md).
+
 ## Themes
 
 Browse and download community themes, or share your own, at [MokaPotGames/pathbeam-themes](https://github.com/MokaPotGames/pathbeam-themes). Custom themes need [Pathbeam Pro](https://pathbeam.app/pro/).
-
-## Help
-
-This repository doesn't take issues. For help or feedback, email [support@pathbeam.app](mailto:support@pathbeam.app) or visit [pathbeam.app](https://pathbeam.app).
 
 ## License
 

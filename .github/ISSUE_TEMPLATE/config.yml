@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private questions, licences and payments
+    url: https://pathbeam.app
+    about: Email support@pathbeam.app. Don't post anything private in an issue.
+  - name: Themes
+    url: https://github.com/MokaPotGames/pathbeam-themes
+    about: Download community themes, or share your own.

@@ -1,0 +1,77 @@
+name: Bug report
+description: Something in Pathbeam doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. Please check you have the [latest version](https://github.com/MokaPotGames/Pathbeam/releases/latest) and search the [existing issues](https://github.com/MokaPotGames/Pathbeam/issues?q=is%3Aissue) first.
+        Issues are public: don't post anything private, such as file names you'd rather keep to yourself. Email support@pathbeam.app instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what you expected to happen. A screenshot or a short video helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be made to happen again?
+      placeholder: |
+        1. Open search with Ctrl+Alt+Space
+        2. Type ...
+        3. ...
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Pathbeam?
+      options:
+        - Search and results
+        - Plain-language (AI) search
+        - Search inside files
+        - File Explorer, the desktop or Open and Save dialogs
+        - Folder menu (middle-click)
+        - Commands and windows (> and <)
+        - Themes and appearance
+        - Settings
+        - Integrated apps (Pro)
+        - AI assistants (MCP)
+        - Installing and updating
+        - Speed or memory
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Pathbeam version
+      description: In Settings → About.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: dropdown
+    id: installed
+    attributes:
+      label: Installed with
+      options:
+        - The download (Pathbeam.exe)
+        - PowerShell (irm … | iex)
+        - winget
+        - Scoop
+        - Chocolatey
+  - type: textarea
+    id: report
+    attributes:
+      label: Problem report
+      description: If Pathbeam closed unexpectedly, Settings → About → Problem reports → Show has its report. Reports can include file and folder names from your PC, so check it before pasting, or send it with Email report instead.
+      render: text
