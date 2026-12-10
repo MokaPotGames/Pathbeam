@@ -36,17 +36,15 @@ To move them up or down the results, or hide them, change the **Control Panel** 
 
 ## Browser bookmarks
 
-Pathbeam searches the bookmarks saved in every profile of these browsers:
+Pathbeam searches the bookmarks saved in every profile of the browsers installed on your PC that are built on Chromium, such as:
 
-- Chrome, and its Beta, Dev and Canary versions
-- Microsoft Edge, and its Beta, Dev and Canary versions
+- Google Chrome
+- Microsoft Edge
 - Brave
 - Vivaldi
-- Opera and Opera GX
-- Chromium
 - Yandex
 
-Firefox isn't supported yet.
+Their Beta and Dev versions work too. Pathbeam finds the browsers you could choose as your default browser, so Chrome Canary isn't included. Opera, Opera GX and Firefox aren't supported.
 
 ### Find a bookmark
 

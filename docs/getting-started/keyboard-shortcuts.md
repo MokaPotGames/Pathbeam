@@ -11,6 +11,7 @@ Pathbeam is quickest from the keyboard. This page lists its default shortcuts, t
 | <kbd>Win</kbd> on its own | Open search instead of Start, once you turn on **Settings → General → Open search with the Windows key**. It's off at first. |
 | Start typing in a file list | Search that folder, in File Explorer, on the desktop, or in an Open or Save dialog. See [Search in File Explorer](../windows/file-explorer.md). |
 | Middle-click empty space in a file list | Open the [folder menu](../windows/folder-menu.md). |
+| <kbd>Ctrl</kbd>+<kbd>G</kbd> in an Open or Save dialog | Go to the folder open in the File Explorer window you used last. See [Open and Save dialogs](../windows/open-save-dialogs.md#ctrlg-go-to-file-explorers-folder). |
 
 [Gaming mode](../windows/gaming-mode.md) pauses all of these except the Windows key. Double-clicking Pathbeam's icon in the notification area opens search even then.
 

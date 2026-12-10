@@ -30,6 +30,15 @@ Some details:
 
 Quick switch only changes the folder. It never clicks **Open** or **Save** for you, so nothing is opened, nothing is saved over, and no "replace the file?" question appears. Any name you've already typed in the **File name** box is kept, and the keyboard goes back to where it was.
 
+## Ctrl+G: go to File Explorer's folder
+
+To skip clicking over to File Explorer, press <kbd>Ctrl</kbd>+<kbd>G</kbd> in an **Open** or **Save** dialog. The dialog goes straight to the folder open in the File Explorer window you used last. Any name you've typed stays.
+
+- It works whether or not **Dialogs follow your Explorer folder** is on, so you can turn that off and use the key instead.
+- A File Explorer window opened before Pathbeam started counts too.
+- With [Pathbeam Pro](../pro/file-managers.md), file managers that dialogs follow count as well.
+- Change the key or turn it off in **Settings → Shortcuts**. Outside Open and Save dialogs, <kbd>Ctrl</kbd>+<kbd>G</kbd> does what it always did.
+
 ## Search from the dialog
 
 You can also search right inside the dialog.
