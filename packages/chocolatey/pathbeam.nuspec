@@ -2,13 +2,13 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>pathbeam</id>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <packageSourceUrl>https://github.com/MokaPotGames/Pathbeam/tree/main/packages/chocolatey</packageSourceUrl>
     <owners>MokaPotGames</owners>
     <title>Pathbeam</title>
     <authors>Moka Pot Games</authors>
     <projectUrl>https://pathbeam.app</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/MokaPotGames/Pathbeam@v1.0.0/images/icon.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/MokaPotGames/Pathbeam@v1.1.0/images/icon.png</iconUrl>
     <copyright>Pathbeam © 2026 Moka Pot Games</copyright>
     <licenseUrl>https://pathbeam.app/legal/terms/</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
@@ -22,7 +22,9 @@ Pathbeam is free to use, with no trial or time limit. Pathbeam Pro is an optiona
 Pathbeam installs for the Windows account that runs choco, in %LOCALAPPDATA%\Programs\Pathbeam, and starts when you sign in. On a standard account, where choco runs as an administrator's account, Pathbeam is installed for that administrator: winget, Scoop and pathbeam.app/install.ps1 install it for you without administrator rights. Uninstalling keeps your settings.
 
 Needs 64-bit Windows 10 (version 1809 or later) or Windows 11.</description>
-    <releaseNotes>https://github.com/MokaPotGames/Pathbeam/releases/tag/v1.0.0</releaseNotes>
+    <releaseNotes>https://github.com/MokaPotGames/Pathbeam/releases/tag/v1.1.0
+
+VirusTotal scan of this Pathbeam.exe: https://www.virustotal.com/gui/file/446a662fdda82e7bcf4f08dc4501683eb9872ff2224f77993542c41bbdef06dc</releaseNotes>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />

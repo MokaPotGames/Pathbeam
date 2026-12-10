@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Search your PC, apps and the web from one box.",
   "homepage": "https://pathbeam.app",
   "license": {
@@ -9,8 +9,8 @@
   "notes": "Pathbeam installs itself in %LOCALAPPDATA%\\Programs\\Pathbeam and starts when you sign in. Its settings stay when you uninstall it.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/MokaPotGames/Pathbeam/releases/download/v1.0.0/Pathbeam.exe",
-      "hash": "23cf259ef81424a24eacc1bf58a1f089a46040e24a693ca1c6dc987f5c254bd2"
+      "url": "https://github.com/MokaPotGames/Pathbeam/releases/download/v1.1.0/Pathbeam.exe",
+      "hash": "446a662fdda82e7bcf4f08dc4501683eb9872ff2224f77993542c41bbdef06dc"
     }
   },
   "installer": {
