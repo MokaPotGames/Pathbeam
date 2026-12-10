@@ -2,6 +2,11 @@
   <img src="images/banner.png" width="100%" alt="Pathbeam: search files, folders and apps">
 </p>
 
+<p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/MokaPotGames/Pathbeam?label=release&color=0a7bbf" alt="Latest release"></a>
+  <a href="../../releases"><img src="https://img.shields.io/github/v/release/MokaPotGames/Pathbeam?include_prereleases&label=beta&color=e08a1e" alt="Latest beta"></a>
+</p>
+
 **Pathbeam is a free search bar for Windows 10 and 11.** It finds any file, folder or app on your PC as you type, and understands searches in plain language with a small AI model that runs on your PC. Nothing leaves your computer: no account, no telemetry, no internet needed.
 
 This repository hosts Pathbeam's releases, and takes bug reports and feature requests. Pathbeam is closed-source software: this repository **does not** contain its source code.
@@ -23,6 +28,8 @@ More at [pathbeam.app](https://pathbeam.app).
 ## Download
 
 Get `Pathbeam.exe` from the [latest release](../../releases/latest). Open it and it installs itself, for you alone and without administrator rights.
+
+**Try the beta:** test versions of what's coming next are on the [releases page](../../releases), marked *Pre-release*. They install the same way, and any later release installs over them.
 
 Each release lists the SHA-256 of `Pathbeam.exe`. To check a download, compare it with `Get-FileHash .\Pathbeam.exe`.
 
