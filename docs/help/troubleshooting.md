@@ -127,7 +127,10 @@ The next time Pathbeam starts, a notification says **Pathbeam closed unexpectedl
 - **Show** selects the report in File Explorer, so you can read it.
 - **Email report** opens your email app with a message to support@pathbeam.app that holds the report, and selects the report file in File Explorer in case you'd like to attach it. Without an email app, Pathbeam copies the address for you.
 
-<!-- screenshot: Settings → About → Problem reports, with a report -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-about.webp">
+  <img src="../images/light/settings-about.webp" alt="Settings → About → Problem reports, with a report" width="1156">
+</picture>
 
 > [!IMPORTANT]
 > A report can include file and folder names from your PC. Read it with **Show** before you send it or paste it anywhere.

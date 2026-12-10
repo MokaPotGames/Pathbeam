@@ -12,7 +12,10 @@ Settings is where you change how Pathbeam looks, what it searches and how it fit
 
 Settings opens in its own window, with its own taskbar button. Search and Pathbeam's shortcuts keep working while it's open.
 
-<!-- screenshot: the Settings window on the General page, with the sidebar and Find a setting -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-general.webp">
+  <img src="../images/light/settings-general.webp" alt="The Settings window on the General page, with the sidebar and Find a setting" width="1156">
+</picture>
 
 ## The pages
 

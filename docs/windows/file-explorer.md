@@ -17,7 +17,10 @@ Typing works in these places:
 | The desktop | The panel opens in the bottom-right corner of the screen and searches the Desktop folder first. |
 | An Open or Save dialog, or a folder picker | The panel searches the folder the dialog shows. See [Open and Save dialogs](open-save-dialogs.md). |
 
-<!-- screenshot: the search panel in the bottom-right corner of a File Explorer window, with a few results -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/explorer-panel.webp">
+  <img src="../images/light/explorer-panel.webp" alt="The search panel in the bottom-right corner of a File Explorer window, with a few results" width="1060">
+</picture>
 
 ## How results are ordered
 
@@ -76,7 +79,10 @@ The actions list is for files and folders in File Explorer. Bookmarks, and apps 
 > [!NOTE]
 > A few entries that other apps add to the right-click menu draw themselves in a way Pathbeam can't show. They appear greyed out with a reason. Use File Explorer's own right-click menu for those.
 
-<!-- screenshot: the actions list for a file, showing Open Containing Folder, Copy, Cut, Copy Path to Clipboard and the Context Menu section -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/explorer-actions.webp">
+  <img src="../images/light/explorer-actions.webp" alt="The actions list for a file, showing Open Containing Folder, Copy, Cut, Copy Path to Clipboard and the Context Menu section" width="1060">
+</picture>
 
 ## Double-tap Ctrl for search in that folder
 

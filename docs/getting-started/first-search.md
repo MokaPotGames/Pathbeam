@@ -13,7 +13,10 @@ The tour works on a practice folder, **Pathbeam practice** in your user folder, 
 
 To take the tour again, go to **Settings → About → Welcome tour** and select **Take the tour**.
 
-<!-- screenshot: the Welcome to Pathbeam window with "Show me around" and "Skip for now" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/welcome.webp">
+  <img src="../images/light/welcome.webp" alt="The Welcome to Pathbeam window with &quot;Show me around&quot; and &quot;Skip for now&quot;" width="672">
+</picture>
 
 ## Open search
 
@@ -46,8 +49,15 @@ Enlarged search is a bigger window with more in it:
 
 To switch, select **Enlarge** at the right of the search bar, or press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> again while search is open. **Collapse** goes back to compact search and keeps what you typed. Search opens the way you last left it, even after a restart.
 
-<!-- screenshot: compact search with results for "budget" -->
-<!-- screenshot: enlarged search with the tabs, results and preview -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-budget.webp">
+  <img src="../images/light/search-budget.webp" alt="Compact search with results for &quot;budget&quot;" width="916">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-enlarged.webp">
+  <img src="../images/light/search-enlarged.webp" alt="Enlarged search with the tabs, results and preview" width="1148">
+</picture>
 
 ## Type and open
 

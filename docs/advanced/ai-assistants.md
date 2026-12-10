@@ -13,7 +13,10 @@ AI assistants that support the Model Context Protocol (MCP) can find things on y
 > [!IMPORTANT]
 > Pathbeam needs to be running, even if it's only in the notification area. The assistant starts a small helper, `Pathbeam.exe --mcp`, which asks the running Pathbeam for answers. If Pathbeam isn't running, or the switch is off, the assistant is told that Pathbeam isn't answering, and to check both.
 
-<!-- screenshot: Settings → AI, with the two assistant switches and the list of apps -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-ai-assistants.webp">
+  <img src="../images/light/settings-ai-assistants.webp" alt="Settings → AI, with the two assistant switches and the list of apps" width="1156">
+</picture>
 
 ## Add Pathbeam to your assistant
 
@@ -125,7 +128,10 @@ When an assistant asks to change a setting, or to add, change or remove a filter
 
 Assistants can ask to change the theme, glass, animations, the language, shortcuts, commands, web searches, the folder menu, filters, priorities, saved searches, search locations, the folders read inside, favorites and the integration switches. They can't change how often you open things, administrator mode, or the two AI assistant switches. A Pro theme or integration needs [Pathbeam Pro](../pro/pathbeam-pro.md).
 
-<!-- screenshot: the window where an assistant asks to change a setting, with Apply and Don't apply -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/assistant-change.webp">
+  <img src="../images/light/assistant-change.webp" alt="The window where an assistant asks to change a setting, with Apply and Don't apply" width="520">
+</picture>
 
 ### Let AI assistants change settings
 

@@ -13,7 +13,10 @@ There are two switches. You'll find them in **Settings → General → Gaming mo
 
 In Settings, select **Apply** to save your choice. In the tray menu, a click takes effect straight away.
 
-<!-- screenshot: the tray menu with Gaming mode and Automatic gaming mode -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/tray-menu.webp">
+  <img src="../images/light/tray-menu.webp" alt="The tray menu with Gaming mode and Automatic gaming mode" width="243">
+</picture>
 
 ## What pauses
 

@@ -4,7 +4,10 @@ Pathbeam keeps a list of the files and folders on your PC, called the index, so 
 
 Everything here is in **Settings → File Search → Index** and **Settings → File Search → Priorities**. Select **Apply** to save your changes.
 
-<!-- screenshot: Settings → File Search → Index, with a few search locations listed -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-files-index.webp">
+  <img src="../images/light/settings-files-index.webp" alt="Settings → File Search → Index, with a few search locations listed" width="1156">
+</picture>
 
 ## What's searched to start with
 
@@ -117,7 +120,10 @@ Adding locations or leaving folders out updates the index. There's no need to re
 
 On the **Priorities** tab, rules raise or lower whole folders, or names that follow a pattern.
 
-<!-- screenshot: Settings → File Search → Priorities with the default rules -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-files-priorities.webp">
+  <img src="../images/light/settings-files-priorities.webp" alt="Settings → File Search → Priorities with the default rules" width="1156">
+</picture>
 
 | Priority | What it does |
 | --- | --- |

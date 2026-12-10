@@ -2,7 +2,10 @@
 
 Pathbeam can read the text inside your documents, and the details of your pictures, videos and music, so you can find a file by what's in it, not just its name. It's off until you turn it on, and it reads only the folders you choose.
 
-<!-- screenshot: search showing content:invoice results with the matching text in quotes -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-content.webp">
+  <img src="../images/light/search-content.webp" alt="Search showing content:invoice results with the matching text in quotes" width="916">
+</picture>
 
 ## Turn it on
 
@@ -13,7 +16,10 @@ Pathbeam can read the text inside your documents, and the details of your pictur
 
 Everything is read on this PC at low priority, and nothing leaves it.
 
-<!-- screenshot: Settings → File Search → Inside files -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-files-inside-files.webp">
+  <img src="../images/light/settings-files-inside-files.webp" alt="Settings → File Search → Inside files" width="1156">
+</picture>
 
 ## Choose the folders
 

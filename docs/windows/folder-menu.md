@@ -14,7 +14,10 @@ The menu opens at the pointer. It works in every view, including **Details**.
 
 Middle-clicking a file or folder, a column header or a scrollbar does what it normally does, so aim for empty space between or below the files. If the window wasn't in front, the menu opens once your click has brought it forward.
 
-<!-- screenshot: the folder menu open in File Explorer, with the Favorites submenu showing -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/folder-menu.webp">
+  <img src="../images/light/folder-menu.webp" alt="The folder menu open in File Explorer, with the Favorites submenu showing" width="1088">
+</picture>
 
 ## What's in it
 
@@ -61,7 +64,10 @@ With a mouse gesture, the menu only opens in empty space in a file list. With a 
 
 Open **Settings → Menu** to arrange the menu. The **Menu structure** list on the left shows every item. Select one to change its details on the right.
 
-<!-- screenshot: Settings → Menu, with a folder shortcut selected and its details on the right -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-menu.webp">
+  <img src="../images/light/settings-menu.webp" alt="Settings → Menu, with a folder shortcut selected and its details on the right" width="1156">
+</picture>
 
 ### Add items
 

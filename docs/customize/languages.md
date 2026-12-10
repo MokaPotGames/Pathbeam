@@ -29,7 +29,10 @@ At first, Pathbeam uses Windows' display language when it has that language, and
 
 Every open Pathbeam window switches at once, without a restart.
 
-<!-- screenshot: Settings → General with the Display language list open -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-language.webp">
+  <img src="../images/light/settings-language.webp" alt="Settings → General with the Display language list open" width="1156">
+</picture>
 
 > [!TIP]
 > Chose a language you can't read? **Language** is the first setting on the first page of Settings. You can also press <kbd>Ctrl</kbd>+<kbd>F</kbd> in Settings and type `language`, which finds it whatever language Pathbeam is in.

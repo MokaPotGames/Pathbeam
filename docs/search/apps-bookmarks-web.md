@@ -14,7 +14,10 @@ It checks for new apps when it starts and when you open search (at most every fi
 
 To open an app, type a few letters of its name and press <kbd>Enter</kbd>. The letters only need to be in order, so `vsc` finds Visual Studio Code. To see apps only, choose the **Apps** tab in enlarged search, or add `type:app` to your search.
 
-<!-- screenshot: enlarged search on the Apps tab with a few app results -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-apps.webp">
+  <img src="../images/light/search-apps.webp" alt="Enlarged search on the Apps tab with a few app results" width="1148">
+</picture>
 
 ### Pathbeam learns what you open
 
@@ -53,7 +56,10 @@ Firefox isn't supported yet.
 
 Bookmarks rank below apps and above files with the same name, and rise as you open them.
 
-<!-- screenshot: a search showing bookmark results with their browser icons and folder paths -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-bookmarks.webp">
+  <img src="../images/light/search-bookmarks.webp" alt="A search showing bookmark results with their browser icons and folder paths" width="916">
+</picture>
 
 ### Open or copy a bookmark
 
@@ -127,7 +133,10 @@ Enlarged search shows its preview, and right-click offers the usual actions.
 - Opening something this way is a one-off: it doesn't change its ranking or show in **Recent**.
 - If nothing is at that path, Pathbeam searches for what you typed as usual. A network share that takes too long to answer is left to the normal search too.
 
-<!-- screenshot: a pasted path as the only result, with its preview -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-pasted-path.webp">
+  <img src="../images/light/search-pasted-path.webp" alt="A pasted path as the only result, with its preview" width="1148">
+</picture>
 
 ---
 

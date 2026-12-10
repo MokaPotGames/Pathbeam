@@ -17,7 +17,10 @@ To undo it, right-click it again and choose **Remove from favorites**.
 > [!NOTE]
 > Browser bookmarks can't be favourites. They're already saved in your browser.
 
-<!-- screenshot: the right-click menu on a search result, with Add to favorites -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-context-menu.webp">
+  <img src="../images/light/search-context-menu.webp" alt="The right-click menu on a search result, with Add to favorites" width="916">
+</picture>
 
 ## Add a favourite from a folder
 
@@ -32,7 +35,10 @@ See [The folder menu](../windows/folder-menu.md).
 
 Open **Settings → Favorites** to see them all, add several at once, or tidy up.
 
-<!-- screenshot: Settings → Favorites with a few favourites listed -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-favorites.webp">
+  <img src="../images/light/settings-favorites.webp" alt="Settings → Favorites with a few favourites listed" width="1156">
+</picture>
 
 ### Add one
 

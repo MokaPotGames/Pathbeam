@@ -6,7 +6,10 @@ Get back to what you opened lately with the **Recent** tab and the `recent:` fil
 
 In enlarged search, the **Recent** tab lists what you opened lately, newest first, with when you opened it: **Today** or **Yesterday** with the time, or the date.
 
-<!-- screenshot: enlarged search on the Recent tab -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-recent.webp">
+  <img src="../images/light/search-recent.webp" alt="Enlarged search on the Recent tab" width="1148">
+</picture>
 
 1. Open search and enlarge it: select **Enlarge**, or press the search shortcut again while search is open.
 2. Select **Recent**, or press <kbd>Tab</kbd> until it's chosen. <kbd>Shift</kbd>+<kbd>Tab</kbd> goes back.
@@ -58,7 +61,10 @@ A saved search is a search kept under a name. Type the name, and the whole searc
 3. Type a name. The box starts with the search itself.
 4. Press <kbd>Enter</kbd> or select **Save**. <kbd>Esc</kbd> closes without saving.
 
-<!-- screenshot: the Save this search box under the search field -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-save.webp">
+  <img src="../images/light/search-save.webp" alt="The Save this search box under the search field" width="916">
+</picture>
 
 Saving under a name you've already used replaces that saved search. Searches that start with `<`, `>` or `?` can't be saved.
 
@@ -72,7 +78,10 @@ They show in compact search and on the **All** tab of enlarged search, up to fiv
 
 **Settings → File Search → Saved searches** lists every saved search with its **Name** and **Search**.
 
-<!-- screenshot: Settings → File Search → Saved searches -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-files-saved-searches.webp">
+  <img src="../images/light/settings-files-saved-searches.webp" alt="Settings → File Search → Saved searches" width="1156">
+</picture>
 
 - Double-click a cell to change a name or a search.
 - **Add search** adds a new one to change, starting as "PDFs this week" with `ext:pdf modified:week`.

@@ -11,7 +11,10 @@ A character at the start of a search turns it into something else: `>` runs comm
 
 **Create folder** and **Create file** need a name, so <kbd>Enter</kbd> puts their keyword in the box instead. Type the name after it and press <kbd>Enter</kbd> again.
 
-<!-- screenshot: > listing commands, with the keyword and "runs in" folder on each row -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-commands.webp">
+  <img src="../images/light/search-commands.webp" alt="> listing commands, with the keyword and &quot;runs in&quot; folder on each row" width="916">
+</picture>
 
 ### Or type the keyword
 
@@ -59,7 +62,10 @@ Right-click a window for **Switch to window** or **Close window**. Closing asks 
 
 Pathbeam's own windows aren't listed, and nor are windows on other virtual desktops, because Windows hides them from other programs. `<` works in the search window, not in the File Explorer search panel.
 
-<!-- screenshot: < listing open windows with app icons -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-windows.webp">
+  <img src="../images/light/search-windows.webp" alt="< listing open windows with app icons" width="916">
+</picture>
 
 ## Change the theme with `> theme`
 
@@ -75,7 +81,10 @@ When you choose a theme from My themes, it takes your custom theme's place. If y
 
 To make or download themes, see [Themes](../customize/themes.md).
 
-<!-- screenshot: > theme listing the themes, with one marked In use -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-themes.webp">
+  <img src="../images/light/search-themes.webp" alt="> theme listing the themes, with one marked In use" width="916">
+</picture>
 
 ---
 

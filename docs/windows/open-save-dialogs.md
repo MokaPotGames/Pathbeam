@@ -13,7 +13,10 @@ Say you're saving an attachment and the folder you want is already open in File 
 
 This works with **Open** and **Save** dialogs, with **Save As**, and with folder pickers such as **Select Folder**.
 
-<!-- screenshot: a Save dialog that has just moved to the folder shown in a File Explorer window beside it -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/dialog-follow.webp">
+  <img src="../images/light/dialog-follow.webp" alt="A Save dialog that has just moved to the folder shown in a File Explorer window beside it" width="1596">
+</picture>
 
 Some details:
 

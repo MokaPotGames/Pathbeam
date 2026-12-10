@@ -12,7 +12,10 @@ They're all off until you turn them on.
 
 Without Pathbeam Pro, the page says **To use these apps, get Pathbeam Pro.** and the switches can't be turned on. **Get Pro** takes you to **Settings → About**: see [Pathbeam Pro](pathbeam-pro.md).
 
-<!-- screenshot: Settings → Integration → Integrated apps, with Directory Opus's options open -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-integration-opus.webp">
+  <img src="../images/light/settings-integration-opus.webp" alt="Settings → Integration → Integrated apps, with Directory Opus's options open" width="1156">
+</picture>
 
 ## Choose what each one does
 

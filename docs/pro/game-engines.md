@@ -28,13 +28,19 @@
 
 The words in brackets show your own shortcuts, as set in **Settings → Shortcuts**.
 
-<!-- screenshot: Settings → Integration → Game engines, with Unity's options open -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-integration-unity.webp">
+  <img src="../images/light/settings-integration-unity.webp" alt="Settings → Integration → Game engines, with Unity's options open" width="1156">
+</picture>
 
 ## Add Pathbeam's add-on to a project
 
 None of the editors tell other programs which folder their file browser shows. So when you open a project without it, Pathbeam offers to add a small add-on of its own. A notice appears in the bottom-right corner, without taking the keyboard from the editor: **Use Pathbeam with** *your project*?
 
-<!-- screenshot: the "Use Pathbeam with …?" notice over Unity -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/unity-notice.webp">
+  <img src="../images/light/unity-notice.webp" alt="The &quot;Use Pathbeam with Starfall?&quot; notice Pathbeam shows when Unity opens a project without its add-on" width="424">
+</picture>
 
 - **Install** adds the add-on to the project.
 - **Not now** closes the notice. Pathbeam asks again the next time the editor opens that project.

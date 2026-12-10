@@ -38,7 +38,10 @@ Each licence is for one person, and covers every PC that person uses.
 
 Pathbeam says **Pathbeam Pro is active. Thank you!** From then on, **Settings → About** shows **Pathbeam Pro, licensed to** your name, with the email address you bought with and the date.
 
-<!-- screenshot: Settings → About → Pathbeam Pro, with Pro active -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-about.webp">
+  <img src="../images/light/settings-about.webp" alt="Settings → About → Pathbeam Pro, with Pro active" width="1156">
+</picture>
 
 > [!NOTE]
 > **Buy Pro** and **Activate** only open pages in your browser. Pathbeam itself sends nothing.

@@ -2,7 +2,10 @@
 
 You don't have to learn filters to search well. Type what you want in your own words, such as `photos from last week in Downloads`, and Pathbeam works out the search you mean and shows its results.
 
-<!-- screenshot: search with "photos from last week in Downloads" typed, the bar under the box and the results -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-plain-language.webp">
+  <img src="../images/light/search-plain-language.webp" alt="Search with &quot;photos from last week in Downloads&quot; typed, the bar under the box and the results" width="916">
+</picture>
 
 ## Type a sentence
 
@@ -40,7 +43,10 @@ Pathbeam reads sentences in all nine of its languages, whatever language the app
 
 When Pathbeam has read your sentence, the bar under the search box says what it understood, in words, followed by the search it ran in Pathbeam's own [search syntax](filters.md). For example, `photos from last week in Downloads` becomes *Pictures in Downloads, changed since* the day last week began, and the search `pic: in:Downloads modified:2026-11-30..`.
 
-<!-- screenshot: the bar under the search box with Search the words instead and Edit -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-plain-language-bar.webp">
+  <img src="../images/light/search-plain-language-bar.webp" alt="The bar under the search box with Search the words instead and Edit" width="900">
+</picture>
 
 | On the bar | What it does |
 | --- | --- |
@@ -97,7 +103,10 @@ Reading a sentence takes a fraction of a second. If it takes longer, the results
 
 ## Settings → AI
 
-<!-- screenshot: Settings → AI with Read plain-language searches and the two Run the model on cards -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-ai.webp">
+  <img src="../images/light/settings-ai.webp" alt="Settings → AI with Read plain-language searches and the two Run the model on cards" width="1156">
+</picture>
 
 ### Turn it off
 

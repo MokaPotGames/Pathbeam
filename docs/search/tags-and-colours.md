@@ -2,7 +2,10 @@
 
 Give files, folders and apps your own tags, such as `invoices` or `project-x`, and one of eight colours. Then find everything with a tag or colour in one search, wherever it's stored.
 
-<!-- screenshot: the tag editor open over search results, with two tags and a colour chosen -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-tag-editor.webp">
+  <img src="../images/light/search-tag-editor.webp" alt="The tag editor open over search results, with two tags and a colour chosen" width="928">
+</picture>
 
 ## Tag something
 
@@ -70,7 +73,10 @@ Colour names are typed in English, whatever language Pathbeam is in.
 
 **Settings → Tags** lists your tags and everything you've tagged.
 
-<!-- screenshot: Settings → Tags with Your tags and Tagged items -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-tags.webp">
+  <img src="../images/light/settings-tags.webp" alt="Settings → Tags with Your tags and Tagged items" width="1156">
+</picture>
 
 **Your tags** shows each tag with how many items carry it. Select a tag to:
 

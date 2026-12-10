@@ -2,7 +2,10 @@
 
 Change how Pathbeam looks in **Settings → Appearance**. Pick a built-in theme and turn glass on or off. With ★ [Pathbeam Pro](../pro/pathbeam-pro.md) you can also make your own theme, with your colours, your font, and a picture or looping video behind the search window.
 
-<!-- screenshot: Settings → Appearance with the row of theme swatches -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-appearance.webp">
+  <img src="../images/light/settings-appearance.webp" alt="Settings → Appearance with the row of theme swatches" width="1156">
+</picture>
 
 ## Choose a theme
 
@@ -59,7 +62,10 @@ Anyone can make, preview, save, export and share a custom theme. Applying one ne
 
 When you apply another theme later, your custom theme is kept, ready for next time.
 
-<!-- screenshot: the Custom theme editor with the live preview beside it -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-theme-editor.webp">
+  <img src="../images/light/settings-theme-editor.webp" alt="The Custom theme editor with the live preview beside it" width="1156">
+</picture>
 
 ### Colours
 
@@ -130,7 +136,10 @@ Each of three windows can have its own picture or looping video behind it: the s
 > [!TIP]
 > A short video is plenty. Behind dimming and blur, a seamless 1280 × 720 loop of 5 to 20 seconds looks the same as a bigger one. It also keeps the theme small and uses less memory. A 720p video takes about 130 MB of memory.
 
-<!-- screenshot: a video theme playing behind the search window -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-video-theme.webp">
+  <img src="../images/light/search-video-theme.webp" alt="A video theme playing behind the search window" width="956">
+</picture>
 
 ### The live preview and readability
 
@@ -222,7 +231,10 @@ Type `> theme` in search to list the themes: Pathbeam's own, your custom theme a
 
 See [Commands, windows and themes](../search/commands-and-windows.md) for more you can do with `>`.
 
-<!-- screenshot: "> theme" in the search window, listing themes -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-themes.webp">
+  <img src="../images/light/search-themes.webp" alt="&quot;> theme&quot; in the search window, listing themes" width="916">
+</picture>
 
 ## Themes made by an assistant
 

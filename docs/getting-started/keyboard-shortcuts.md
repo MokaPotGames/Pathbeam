@@ -100,7 +100,10 @@ In the list of actions for a result:
 | **Folder action menu** | Middle mouse button |
 | **Held key or modifiers** | <kbd>Ctrl</kbd> |
 
-<!-- screenshot: Settings → Shortcuts with a binding being recorded -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-shortcuts-recording.webp">
+  <img src="../images/light/settings-shortcuts-recording.webp" alt="Settings → Shortcuts with a binding being recorded" width="1156">
+</picture>
 
 To record a new shortcut:
 

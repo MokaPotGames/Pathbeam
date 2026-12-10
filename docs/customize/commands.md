@@ -21,7 +21,10 @@ Turn a command off by clearing its **Enabled** switch. A command that's off can'
 
 Changes are saved when you select **Apply** or **Done**. **Cancel** throws away what you changed since you last applied. Editing a command never runs it.
 
-<!-- screenshot: Settings → Commands with a custom command selected and its fields showing -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-commands.webp">
+  <img src="../images/light/settings-commands.webp" alt="Settings → Commands with a custom command selected and its fields showing" width="1156">
+</picture>
 
 ## Add a command
 

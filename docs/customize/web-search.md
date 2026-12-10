@@ -13,7 +13,10 @@ Nothing opens, and nothing is sent anywhere, until you press <kbd>Enter</kbd>.
 
 To search the web without a keyword, type `?` and your search instead: `? weather tomorrow`. That always searches with Google, whichever providers are on. See [Apps, bookmarks and the web](../search/apps-bookmarks-web.md).
 
-<!-- screenshot: search showing the "Search YouTube for “bread recipe”" row -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-youtube.webp">
+  <img src="../images/light/search-youtube.webp" alt="Search showing the &quot;Search YouTube for “bread recipe”&quot; row" width="916">
+</picture>
 
 ## The providers Pathbeam comes with
 
@@ -44,7 +47,10 @@ When a provider is off, its keyword is just a word, so `wiki cats` is an ordinar
 > [!TIP]
 > When the first word you type is an enabled provider's keyword, search shows the web search instead of files. If that gets in your way, give the provider a longer keyword, or turn it off. To search your files for that word once, put it in quotes: `"so" notes`.
 
-<!-- screenshot: Settings → Web Search with the provider table -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-web-search.webp">
+  <img src="../images/light/settings-web-search.webp" alt="Settings → Web Search with the provider table" width="1156">
+</picture>
 
 ## Add your own provider
 

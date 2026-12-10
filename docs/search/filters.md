@@ -2,7 +2,10 @@
 
 Filters narrow a search to exactly what you want: a type of file, a folder, a date, a size, a tag and more. Type them in the search box along with your words, as many together as you like.
 
-<!-- screenshot: search showing "budget ext:xlsx modified:year" with matching results -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-filters.webp">
+  <img src="../images/light/search-filters.webp" alt="Search showing &quot;budget ext:xlsx modified:year&quot; with matching results" width="916">
+</picture>
 
 ## How filters work
 
@@ -20,7 +23,10 @@ Filters work in search and in the search panel in File Explorer (see [Search in 
 
 You don't have to remember any of this. Type `/` in the search box and Pathbeam lists every filter, each with what it finds and an example. Keep typing to narrow the list: `/mo` leaves `modified:`.
 
-<!-- screenshot: the / filter list open under the search box -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-filter-list.webp">
+  <img src="../images/light/search-filter-list.webp" alt="The / filter list open under the search box" width="916">
+</picture>
 
 | Key | What it does |
 | --- | --- |
@@ -192,7 +198,10 @@ See [Commands, windows and themes](commands-and-windows.md) and [Apps, bookmarks
 
 Name a search, then use it anywhere as its keyword with a colon. For example, `work:` could stand for `ext:pdf,docx in:Clients modified:month`, so typing `work:` runs all of that at once.
 
-<!-- screenshot: Settings → Filters → Your filters with a work: filter and the line under the table -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-filters-your-filters.webp">
+  <img src="../images/light/settings-filters-your-filters.webp" alt="Settings → Filters → Your filters with a work: filter and the line under the table" width="1156">
+</picture>
 
 1. Open **Settings → Filters** and choose **Your filters**.
 2. Select **Add filter**. A new filter appears, called "My filter", ready to change.
@@ -239,7 +248,10 @@ For example, add a kind named Archive with the keyword `zip`, the kind File and 
 
 **Settings → Filters → All filters** lists every filter in one table, with what it finds and an example. It includes your kinds of file and your own filters, and ends with what else search takes at its start (`<`, `?`, `>` and `/`). On the **Kinds of file** tab, **All filters you can type…** takes you there.
 
-<!-- screenshot: Settings → Filters → All filters -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-filters-all-filters.webp">
+  <img src="../images/light/settings-filters-all-filters.webp" alt="Settings → Filters → All filters" width="1156">
+</picture>
 
 ## When a filter can't be read
 

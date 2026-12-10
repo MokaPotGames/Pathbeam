@@ -12,7 +12,10 @@ Files whose names match what you typed are still listed below the answer.
 
 The calculator works in the search window: in compact search, or on the **All** tab of enlarged search. It isn't in the File Explorer search panel.
 
-<!-- screenshot: compact search showing "= 5,740" as the first result -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-calculator.webp">
+  <img src="../images/light/search-calculator.webp" alt="Compact search showing &quot;= 5,740&quot; as the first result" width="916">
+</picture>
 
 ## What the answer row does
 

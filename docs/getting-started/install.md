@@ -18,7 +18,10 @@ You don't need an account, administrator rights or an internet connection to use
    - **Move this download to the Recycle Bin** is on when the download is in your Downloads folder. You won't need it once Pathbeam is installed.
 4. Select **Install**.
 
-<!-- screenshot: the Install Pathbeam window with its two choices -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/install-window.webp">
+  <img src="../images/light/install-window.webp" alt="The Install Pathbeam window with its two choices" width="620">
+</picture>
 
 Pathbeam copies itself into your apps, adds itself to Start and to Windows' list of installed apps, and starts. Because it keeps its own copy, it keeps working after you clear your Downloads folder. The first time it starts, it shows the welcome tour: see [Your first search](first-search.md).
 
@@ -95,7 +98,10 @@ Uninstall it either way:
 
 The **Uninstall Pathbeam** window removes Pathbeam from your apps and from Start, and stops it starting when you sign in. Tick **Also remove my settings, tags and license** if you want everything gone, then select **Uninstall**.
 
-<!-- screenshot: the Uninstall Pathbeam window with "Also remove my settings, tags and license" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/uninstall-window.webp">
+  <img src="../images/light/uninstall-window.webp" alt="The Uninstall Pathbeam window with &quot;Also remove my settings, tags and license&quot;" width="616">
+</picture>
 
 | | Without the box ticked | With the box ticked |
 |---|---|---|
