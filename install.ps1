@@ -60,7 +60,8 @@ function Install-Pathbeam([switch]$Silent, [string]$Version, [string]$Releases) 
         }
 
         Write-Host 'Installing...'
-        $arguments = if ($Silent) { '--install --silent' } else { '--install' }
+        # --from script: Pathbeam's Update in Settings runs this script again.
+        $arguments = if ($Silent) { '--install --silent --from script' } else { '--install --from script' }
         $process = [Diagnostics.Process]::Start($exe, $arguments)
         $process.WaitForExit()
         switch ($process.ExitCode) {
