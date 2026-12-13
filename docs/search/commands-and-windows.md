@@ -45,6 +45,7 @@ In the [File Explorer search panel](../windows/file-explorer.md), `>` and keywor
 | `connections` | Network connections | Opens Control Panel's Network Connections. |
 | `hosts` | Edit Hosts (Admin) | Opens Windows' hosts file in Notepad as administrator. Windows asks for permission. |
 | `getthemes` | Get themes | Opens the community themes on GitHub in your browser. `> themes` finds it too. |
+| `update` | Update Pathbeam | Checks for a newer Pathbeam the way you installed it, and updates when there is one. `> update winget` (or `scoop`, `chocolatey`, `powershell`, `github`) uses another way. See [Update Pathbeam](../getting-started/install.md#update-pathbeam). |
 
 - Create folder and Create file never replace something that's already there. If the name is taken, Pathbeam says so.
 - Typing `settings` also opens Settings, and `reindex` also rebuilds the index, while those commands are turned on.
@@ -71,7 +72,8 @@ Pathbeam's own windows aren't listed, and nor are windows on other virtual deskt
 
 1. Open search and type `> theme`. Pathbeam lists its themes: Follow Windows, Light and Dark, then Pearl, Ocean, Rose and Midnight, your custom theme, and the themes in **My themes**.
 2. To find one by name, type it instead: `> dark` or `> ocean`.
-3. Press <kbd>Enter</kbd>. The theme is used and saved straight away, and search stays open so you can see it.
+3. Move through the list with <kbd>↓</kbd> and <kbd>↑</kbd>. Each theme shows as you reach it, so you can see it before you choose.
+4. Press <kbd>Enter</kbd> to keep the theme shown. It's saved straight away, and search stays open so you can see it. To go back to the theme you had, move away from the themes or close search.
 
 The theme in use is marked **In use**. Themes are listed in the search window, not in the File Explorer search panel.
 

@@ -65,7 +65,21 @@ If you run Pathbeam as administrator, Windows asks for permission each time it s
 
 ## Update Pathbeam
 
-Pathbeam never goes online, so it doesn't check for new versions or update itself. To update:
+Pathbeam never goes online on its own, only when you click **Check for updates** or **Update**. It never updates itself in the background.
+
+### From Settings
+
+1. Open **Settings → About**. Under **Updates**, **Update with** shows the way you installed Pathbeam: winget, Scoop, Chocolatey, PowerShell's install command, or GitHub for the download. You can pick another.
+2. Select **Check for updates**. Pathbeam asks that way for its newest version and says, for example, "Up to date · 1.2.0 is the newest on winget" or "Update available · 1.2.0 is out on winget, you have 1.1.2".
+3. When there's a newer version, the button becomes **Update**. Select it:
+   - winget, Scoop, Chocolatey and PowerShell update Pathbeam in a PowerShell window you can watch. Chocolatey's asks for administrator permission.
+   - GitHub opens the releases page in your browser. Download the newer `Pathbeam.exe` there and open it.
+
+### From search
+
+Type `> update` and press <kbd>Enter</kbd> to update the way you installed Pathbeam. To use another, type its name after it: `> update winget`, `> update scoop`, `> update chocolatey`, `> update powershell` or `> update github`. Pathbeam checks first, and only updates when there's a newer version.
+
+### By hand
 
 1. Download the newer `Pathbeam.exe` from the [latest release](https://github.com/MokaPotGames/Pathbeam/releases/latest).
 2. Open it. The **Update Pathbeam** window shows the version you have and the one it installs.
@@ -73,7 +87,7 @@ Pathbeam never goes online, so it doesn't check for new versions or update itsel
 
 Pathbeam closes, is replaced, and opens again. Your settings, tags, license and search index stay as they are.
 
-If you installed from the command line, update the same way you installed:
+If you installed from the command line, you can also run the same tool yourself:
 
 | Tool | Command |
 |---|---|

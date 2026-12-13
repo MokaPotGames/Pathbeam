@@ -1,16 +1,16 @@
 # Search inside files
 
-Pathbeam can read the text inside your documents, and the details of your pictures, videos and music, so you can find a file by what's in it, not just its name. It's off until you turn it on, and it reads only the folders you choose.
+Pathbeam can read the text inside your documents, and the details of your pictures, videos and music, so you can find a file by what's in it, not just its name. It's on for new installs, and it reads only the folders you choose.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../images/dark/search-content.webp">
   <img src="../images/light/search-content.webp" alt="Search showing content:invoice results with the matching text in quotes" width="916">
 </picture>
 
-## Turn it on
+## Turn it on or off
 
 1. Open **Settings → File Search → Inside files**.
-2. Turn on **Read inside files**.
+2. **Read inside files** is on for new installs. If you turned it off before, it stays off until you turn it on.
 3. Check the folders under **Folders read**, and add or remove any (see below).
 4. Select **Apply** or **Done**. Reading starts when you save.
 

@@ -93,6 +93,7 @@ Ask your assistant in your own words, and it chooses what to use. Assistant apps
 | `change_settings` (Change Pathbeam's settings) | Asks to change settings. You're asked first. | **Let AI assistants change settings** |
 | `list_filters`, `save_filter`, `remove_filter` | List every filter search understands, and add, change or remove [your own filters](../search/filters.md). You're asked first before any change. | **Let AI assistants change settings** |
 | `get_themes` (Read Pathbeam's themes) | Reads how themes are made, which theme you use, and what's in My themes. | **Let AI assistants change settings** |
+| `preview_theme` (Preview a theme) | Draws pictures of a theme on Pathbeam's windows, search with results, quick actions and the folder menu, so the assistant can see it before it saves. They show made-up files, never yours or your screen. Nothing changes and you're not asked. | **Let AI assistants change settings** |
 | `save_theme` (Save a theme) | Makes or changes a theme and opens it in Settings for you to look at. See [Themes made by an assistant](#themes-made-by-an-assistant). | **Let AI assistants change settings** |
 
 Pathbeam answers assistants in English, whatever language its menus use. Your assistant can still talk to you in yours.
@@ -108,6 +109,18 @@ Pathbeam answers assistants in English, whatever language its menus use. Your as
 - "Add a Pathbeam command that opens my notes folder."
 - "Make me a Pathbeam theme: deep green with gold accents and round corners."
 - "Use rain.mp4 from my Videos folder as the background of that theme."
+
+## Choose which apps can use Pathbeam
+
+The first time an app connects, Pathbeam asks you first: "*App* wants to use Pathbeam". The window says what the app could do, and which program it is.
+
+| You choose | What happens |
+|---|---|
+| **Allow** | The app can use Pathbeam, within the switches in **Settings → AI**. |
+| **Don't allow** | The app gets nothing from Pathbeam. |
+
+- Pathbeam remembers your answer, even when the app updates. If an app asks several things at once, you're asked once.
+- **Settings → AI → Connected apps** lists every app that has connected, and when it last did. Switch one off to stop it, or select **Forget** to be asked about it again next time.
 
 ## You're asked before anything changes
 
@@ -137,14 +150,15 @@ Assistants can ask to change the theme, glass, animations, the language, shortcu
 
 **Settings → AI → Let AI assistants change settings** sits under the first switch. It's on to start with, and you can change it while **Let AI assistants search with Pathbeam** is on. "They can read Pathbeam's settings and ask to change them, such as the theme, shortcuts, commands or the folder menu. Pathbeam shows you each change and applies it only if you agree."
 
-Turn it off to keep assistants to searching. They then can't read your settings, filters or themes, ask for changes, or save themes.
+Turn it off to keep assistants to searching. They then can't read your settings, filters or themes, ask for changes, or preview or save themes.
 
 ## Themes made by an assistant
 
-Describe the theme you'd like, and the assistant can make it: colours, font, text size, corners, spacing, the search window's width, border and shadow, how results look, and a picture or looping MP4 video behind each window.
+Describe the theme you'd like, and the assistant can make it: everything the [Theme editor](../customize/themes.md#-the-theme-editor) has, from colours and fonts to a picture or looping MP4 video behind each window, a frame, and glows and backgrounds with code of their own.
 
 - The assistant makes pictures and videos with its own tools, and tells Pathbeam where they are on this PC. Pathbeam copies them into the theme after the same checks as Settings: PNG, JPEG, BMP or GIF up to 10 MB, MP4 up to 12 MB, and nothing from another computer.
-- The theme goes into My themes, and Settings opens at **Appearance → Custom** with the theme previewed. A message says which assistant made it: "*Assistant* saved *Name* to My themes".
+- Before saving, the assistant can look at pictures of the theme with `preview_theme` and change it until it looks right.
+- The theme goes into My themes, and Settings opens at **Appearance → Custom** with the theme previewed. If the [Theme editor](../customize/themes.md#-the-theme-editor) is open, the theme shows there. A message says which assistant made it: "*Assistant* saved *Name* to My themes".
 - If you were in the middle of changing a theme there, your changes stay, and the message offers **Show it** instead.
 - Saving under a name already in My themes updates that theme. The earlier version goes to the Recycle Bin, and the message offers **Undo**.
 - The assistant is told what Pathbeam adjusted to fit: numbers out of range, choices it doesn't know, a font that isn't installed, and colours that are hard to read.

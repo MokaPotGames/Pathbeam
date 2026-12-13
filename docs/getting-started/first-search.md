@@ -73,11 +73,20 @@ You can also:
 - Type `/` to choose from every filter, such as `ext:` for file types and `modified:` for dates. See [Filters and search syntax](../search/filters.md).
 - Paste a whole path, such as `C:\Users\Public\Pictures`, and press <kbd>Enter</kbd> to open it.
 
+## Finish names with Tab
+
+Type the start of a name and press <kbd>Tab</kbd>. Pathbeam finishes it from the names of your files, folders and apps, with the rest shown faded after what you typed, as a terminal does.
+
+- Press <kbd>Tab</kbd> again to go through the other names, and <kbd>Shift</kbd>+<kbd>Tab</kbd> to go back.
+- Press <kbd>Enter</kbd> or <kbd>→</kbd> to take the name shown.
+- After a folder's name, type <kbd>\</kbd> or <kbd>/</kbd> to go into it. The next <kbd>Tab</kbd> lists what's inside.
+- Press <kbd>Esc</kbd>, or keep typing, to leave the name as you typed it.
+
 While Pathbeam builds its index for the first time, results appear as it scans each location. By default it searches every drive on your PC: see [What Pathbeam searches](../customize/search-locations.md).
 
 ## The tabs
 
-Enlarged search has tabs above the results. Press <kbd>Tab</kbd> and <kbd>Shift</kbd>+<kbd>Tab</kbd> to move between them, or click one.
+Enlarged search has tabs above the results. Press <kbd>Ctrl</kbd>+<kbd>Tab</kbd> and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd> to move between them, or click one. You can change these keys in **Settings → Shortcuts**.
 
 | Tab | Shows |
 |---|---|

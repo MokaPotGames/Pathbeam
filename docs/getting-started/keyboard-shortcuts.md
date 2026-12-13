@@ -29,16 +29,25 @@ Your own commands can have shortcuts too. See [Custom commands](../customize/com
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> | Save what's typed as a named search. See [Recent and saved searches](../search/recent-and-saved.md). |
 | <kbd>Ctrl</kbd>+<kbd>F</kbd> | Go to the search box and select its text, ready to type over. |
 | <kbd>Backspace</kbd> | Go back to the search box from the results or buttons, keeping what you typed. |
-| <kbd>Tab</kbd> / <kbd>Shift</kbd>+<kbd>Tab</kbd> | In enlarged search, move to the next or previous tab. |
-| <kbd>Ctrl</kbd>+<kbd>Tab</kbd> | In enlarged search, move to the buttons. |
+| <kbd>Tab</kbd> | Finish the name you're typing from your files, folders and apps. See [Finish names with Tab](first-search.md#finish-names-with-tab). With nothing to finish, it moves to the next button. |
+| <kbd>Ctrl</kbd>+<kbd>Tab</kbd> / <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd> | In enlarged search, move to the next or previous tab. |
 | <kbd>/</kbd> | List every filter to choose from. See [Filters and search syntax](../search/filters.md). |
 | <kbd>Esc</kbd> | Hide search. Pathbeam keeps running. |
+
+While a name is shown faded after what you typed:
+
+| Shortcut | What it does |
+|---|---|
+| <kbd>Tab</kbd> / <kbd>Shift</kbd>+<kbd>Tab</kbd> | Show the next or previous name. |
+| <kbd>Enter</kbd> or <kbd>→</kbd> | Take the name shown. |
+| <kbd>\</kbd> or <kbd>/</kbd> | Take a folder's name and go into it. The next <kbd>Tab</kbd> lists what's inside. |
+| <kbd>Esc</kbd> | Drop the faded name and keep what you typed. |
 
 While the filter list is open:
 
 | Shortcut | What it does |
 |---|---|
-| <kbd>↓</kbd> / <kbd>↑</kbd> | Choose a filter. |
+| <kbd>↓</kbd> / <kbd>↑</kbd> | Choose a filter. You can also point at one with the mouse. |
 | <kbd>Tab</kbd> or <kbd>Enter</kbd> | Put the chosen filter in the search box. |
 | <kbd>Esc</kbd> | Close the list. |
 

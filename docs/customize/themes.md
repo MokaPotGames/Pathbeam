@@ -1,6 +1,6 @@
 # Themes
 
-Change how Pathbeam looks in **Settings → Appearance**. Pick a built-in theme and turn glass on or off. With ★ [Pathbeam Pro](../pro/pathbeam-pro.md) you can also make your own theme, with your colours, your font, and a picture or looping video behind the search window.
+Change how Pathbeam looks in **Settings → Appearance**. Pick a built-in theme and turn glass on or off. With ★ [Pathbeam Pro](../pro/pathbeam-pro.md) you can also make your own theme in the Theme editor: your colours and font, a picture or looping video behind each window, a frame, a glow, and effects you write yourself.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-appearance.webp">
@@ -22,7 +22,7 @@ Change how Pathbeam looks in **Settings → Appearance**. Pick a built-in theme 
 | **Ocean** | Cool teal and sea glass | ★ Pathbeam Pro |
 | **Rose** | Blush and lavender | ★ Pathbeam Pro |
 | **Midnight** | Deep violet and ink | ★ Pathbeam Pro |
-| **Custom** | Your own colours. See [Custom themes](#-custom-themes). | ★ Pathbeam Pro |
+| **Custom** | Your own theme. See [The Theme editor](#-the-theme-editor). | ★ Pathbeam Pro |
 
 Pathbeam's icon in the notification area and on its windows takes the theme's accent colour, a custom one too.
 
@@ -49,39 +49,55 @@ Glass blurs the desktop behind Pathbeam's windows, tinted with your theme's colo
 - Glass needs Windows 11, version 22H2 or later. On older Windows, Pathbeam uses the theme's solid colours instead.
 - Menus, tooltips and other small popups use the same glass as the window they open from.
 - With a picture or video in a custom theme, the picture follows **Opacity** too, so the blurred desktop shows through it.
+- A custom theme can set its own glass in the Theme editor. Then **Glass backdrop** says "The theme in use sets its own glass. Change it in the Theme editor."
 
-## ★ Custom themes
+## ★ The Theme editor
 
 Anyone can make, preview, save, export and share a custom theme. Applying one needs ★ [Pathbeam Pro](../pro/pathbeam-pro.md).
 
-1. In **Settings → Appearance**, select **Custom**. The **Custom theme** editor opens below the themes.
-2. Under **Start from**, select one of the built-in themes to copy its colours, if you like.
-3. Change the colours, font, shape and backgrounds. All of Pathbeam changes as you go.
-4. To keep it in your list, type a name in **Name** under **My themes** and select **Save**.
-5. Select **Apply** or **Done** to use it.
+1. In **Settings → Appearance**, select **Custom**, then **Theme editor**.
+2. The Theme editor shows search, quick actions, the folder menu and a Settings window on your wallpaper. Point at any part to see it outlined, and click it, or pick it from the list on the left.
+3. Change it on the right. All of Pathbeam changes as you go.
+4. To keep it in your list, type a name in **Name** under **My themes** in Settings and select **Save**.
+5. Select **Apply** or **Done** in Settings to use it.
 
 When you apply another theme later, your custom theme is kept, ready for next time.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-theme-editor.webp">
-  <img src="../images/light/settings-theme-editor.webp" alt="The Custom theme editor with the live preview beside it" width="1156">
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/theme-editor.webp">
+  <img src="../images/light/theme-editor.webp" alt="The Theme editor, with the search window outlined and its settings beside it" width="1156">
 </picture>
+
+### Start from colours you like
+
+**Colours from**, at the top of the Theme editor, fills in every colour at once:
+
+- one of Pathbeam's own themes, such as Ocean or Midnight;
+- **My wallpaper**, or **A picture…** of your choice: Pathbeam picks colours from it;
+- **A colour scheme file…**, from pywal, Windows Terminal or base16.
+
+**Reset look** puts everything but the colours back to Pathbeam's own: the font, layout, pictures and effects. **Undo** brings them back for a few seconds after.
+
+### What each part has
+
+| Part | Settings |
+|---|---|
+| **Search window** | **Colours**: **Shading**, **Background** and **Background blend**. **Text**: the font and text size. **Shape**: width, corners, spacing and shadow. **Glass**: how see-through it is. **Position and motion**: where it opens, how it opens, how fast things move, and how it enlarges. **Picture**, and **Background effect**. |
+| **Border and glow** | The border's colour, a gradient that can flow around the window, and its thickness. A **Glow** outside the window. A **Frame** and **Corner ornament** from your own pictures. |
+| **Search box** | **Prompt**, such as `❯` or `λ` in place of the magnifier, the **Hint** shown before you type, the **Box** style, and the text and text cursor colours. |
+| **Result names** | The text colour, the colour of the letters your search matched, and separate colours for folders, apps and files. |
+| **Folders under names** | Whether each result shows its folder, and its colour. |
+| **Selected result** | Its colours, whether it's **Filled**, an **Outline** or a **Bar**, and whether it **Slides** or **Jumps** between results. |
+| **Icons** | Whether results have icons, and whether they're **Windows' own**, **Tinted** or **Symbols**, in your colours. |
+| **Footer and scroll bar** | Whether the footer shows, how many results show, and the colours of lines and the scroll bar. |
+| **Quick actions** and **Folder menu** | Their own picture and background effect, or the same as search, and whether they use the search window's frame. |
+| **Buttons and switches** | The accent, button and button text colours, for Settings and Pathbeam's other windows. |
+
+Text that's hard to read is pointed out under the colour that causes it, with what to aim for. Text should reach 4.5:1 contrast. Icons, outlines and the folder on the selected result should reach 3:1.
 
 ### Colours
 
-Select a colour's swatch to open the colour picker. Drag in the square for saturation and brightness, and along the bar for the hue, or use the arrow keys (hold <kbd>Shift</kbd> for bigger steps). The picker shows the colour **Before** and **Now**. You can also type a hex code, such as `#1E2A44`.
-
-| Group | Colour | What it colours |
-|---|---|---|
-| Window | **Background** | Fills each window from the top left. |
-| Window | **Background blend** | The colour the background fades to at the bottom right. |
-| Text | **Text** | Names, headings and labels. |
-| Text | **Secondary text** | Paths, descriptions and hints. |
-| Accent and buttons | **Accent** | Icons, focus outlines and the active tab. |
-| Accent and buttons | **Buttons** | Main buttons, switches, sliders and progress bars. |
-| Accent and buttons | **Button text** | Text on main buttons, and switch handles. |
-| Selection | **Selection** | The highlighted result or row. |
-| Selection | **Selected text** | Text on the highlighted result or row. |
+Select a colour's swatch to open the colour picker. Drag in the square for saturation and brightness, and along the bar for the hue, or use the arrow keys (hold <kbd>Shift</kbd> for bigger steps). The picker shows the colour **Before** and **Now**. You can also type a hex code, such as `#1E2A44`. Colours marked **Follows the theme** take theirs from another colour until you choose one.
 
 **Shading** sets how hovers, dividers and fields are shaded. **Light** suits pale backgrounds, and **Dark** suits deep ones.
 
@@ -90,37 +106,29 @@ Select a colour's swatch to open the colour picker. Drag in the square for satur
 - **Font:** **Windows default**, or any font installed on your PC. Each font in the list is shown in its own style. Type in the list to search it, use <kbd>↑</kbd> and <kbd>↓</kbd> to move, and press <kbd>Enter</kbd> or click to choose.
 - Japanese, Korean and Chinese text still shows in Windows' own font for that language, whatever font you choose.
 - A font you install while Pathbeam runs shows up in the list by itself. If it doesn't, select **Reload fonts** beside the list.
-- **Text size:** from 80% to 150%. It sizes the text in the search windows, and their rows grow to fit.
+- **Text size:** from 80% to 140%. It sizes the text in the search windows, and their rows grow to fit.
 
-### Shape, spacing and the search window
+### Glass, position and motion
 
 | Setting | Choices |
 |---|---|
-| **Corners** | **Sharp**, **Slightly round**, **Standard**, **Round** or **Pill**, for buttons, fields, menus and rows. Windows only rounds whole windows a little, so windows themselves go square, slightly round or round. |
-| **Spacing** | **Compact**, **Standard** or **Roomy** rows, in both search windows. |
-| **Width** | How wide the search window is. |
-| **Border** | The search window's border colour. Leave it empty for **Default**. |
-| **Border thickness** | From no border to a thick one. |
-| **Shadow** | **Soft** or **Strong**. |
+| **See-through** | **As set in Appearance** (the **Glass** settings above), **Blurred glass**, **Clear glass** or **Solid**. **Tint** sets how strongly the glass takes the theme's colours. |
+| **Opens** | **In the middle of the screen**, **Near the top**, or **Near the bottom, results above**. |
+| **Opening** | **At once**, **Fade in**, **Slide in** or **Pop in**. |
+| **Motion speed** | **Fast**, **Normal** or **Slow**, for opening and moving between results. |
+| **Enlarging** | **Smooth** grows and shrinks search when you enlarge or collapse it. **Snappy** changes its size at once. |
+| **Enlarges** | **To the right**, **Both ways** or **To the left**. |
 
-### How results look
-
-| Setting | What it does |
-|---|---|
-| **Icons** | Shows or hides each result's icon. |
-| **Paths** | Shows or hides the folder line under each result. |
-| **Selected result** | Marks the selected result as **Filled**, **Outline** or **Bar**. |
-
-To undo your font and layout changes, select **Reset** beside **Default font and layout**. Your colours stay as they are.
+With **Animations** off in **Settings → Appearance**, everything changes at once.
 
 ### A picture or video behind the window
 
 Each of three windows can have its own picture or looping video behind it: the search window, quick actions (the search panel that opens in [File Explorer](../windows/file-explorer.md)) and [the folder menu](../windows/folder-menu.md).
 
-1. Under **Backgrounds**, choose the **Window**: **Search window**, **Quick actions** or **Folder menu**.
-2. Beside **Picture**, select **Choose…** and pick a picture or MP4 video.
+1. In the Theme editor, select **Search window**, **Quick actions** or **Folder menu**.
+2. Under **Picture**, select **Choose…** and pick a picture or MP4 video.
 3. Use **Dim picture** and **Blur picture** to keep the text easy to read.
-4. Choose another **Window** to give it a picture too. **Remove** takes a window's picture away.
+4. **Remove** takes a window's picture away. Quick actions and the folder menu can also use the search window's picture.
 
 | Kind of file | Largest size |
 |---|---|
@@ -141,19 +149,40 @@ Each of three windows can have its own picture or looping video behind it: the s
   <img src="../images/light/search-video-theme.webp" alt="A video theme playing behind the search window" width="956">
 </picture>
 
-### The live preview and readability
+### Glow, frame and corner ornaments
 
-Beside the editor, a working preview moves down the page with you, so it stays next to what you're changing:
+Select **Border and glow** in the Theme editor.
 
-- **Search window**, with a search typed and sample results. Type in it to filter them, switch tabs, and hover over and select results.
-- **Quick actions** and **Folder menu**, with their pictures.
-- **Settings**, with a sidebar, a switch, a slider and buttons.
+- **Glow** is a light outside the search window. Choose its size, colour and **Glow style**: **Soft**, **Fire** or **Lightning**, each with sliders such as **Flame height** or **Arcs**, or **Your own**, drawn by code you write (see below). **Speed** sets how fast it moves.
+- **Frame** is a PNG picture with a see-through middle, drawn around the window. Its corners keep their shape while its edges **Stretch** or **Repeat**. Set the **Corner size in the picture**, its **Thickness**, and how far it sits **Outside the window**.
+- **Corner ornament** is a PNG for the top left corner, mirrored for the others. Choose its size, how far it reaches **Past the corner**, and which **Corners** have it.
+- With both a glow and a frame, **Draw the glow** puts it **Behind the frame** or **In front of the frame**.
+- Quick actions and the folder menu can use the search window's frame too.
 
-Under the preview, **Readability** checks each text colour against what it sits on, such as "Text: 12.6:1 contrast, easy to read". When a colour is too faint, it says so and what to aim for. Text should reach 4.5:1. Icons, outlines and the path on the selected result should reach 3:1. Every built-in theme passes.
+### Effects you write
+
+A glow and the windows' backgrounds can be drawn by a few lines of code of your own, an effect. It runs on your graphics card, so it can move smoothly.
+
+1. For a glow, select **Border and glow**, then **Glow style → Your own**. For a background, select **Search window** (or **Quick actions** or **Folder menu**), then **Background effect → Draw with your own effect**.
+2. Select **Edit code**. A code window opens with an example to start from. **Start from** gives you others.
+3. Change the code. It compiles as you type: the window says **Compiles**, or where and why it fails. Pathbeam shows each change straight away.
+
+What an effect can use is listed in the code window, with examples:
+
+- the theme's colours, the time, and sliders you name in the code, which show in the Theme editor for anyone using the theme;
+- the theme's picture or video, and what's on screen behind the window, to make glass or water;
+- what happens in search: where each letter is typed or deleted, the result you move to, what you click, and search opening, with the size of each, and the button or result under the mouse. Effects can answer them, such as with ripples.
+
+Some things to know:
+
+- An effect that draws too slowly is turned off, and the code window says so. Change its code to try again.
+- Effects hold still while **Animations** is off.
+- **Open file** and **Save file** keep an effect as a `.fx` file, to share or edit elsewhere. A theme you export carries its effects inside.
+- [Still Water](https://github.com/MokaPotGames/pathbeam-themes/tree/main/themes/still-water) in the community themes is an example to read: its background is the screen seen through water, with ripples from what you type, move to and click.
 
 ## My themes
 
-**My themes**, at the top of the **Custom theme** editor, keeps your themes so you can switch between them without importing them again. Select a theme in the list to load it into the editor, then select **Apply** to use it.
+**My themes**, in **Settings → Appearance → Custom** under the **Theme editor** button, keeps your themes so you can switch between them without importing them again. Select a theme in the list to preview it and change it in the Theme editor, then select **Apply** to use it.
 
 > [!TIP]
 > Save the theme you're working on before you choose another one from the list.
@@ -163,7 +192,7 @@ Under the preview, **Readability** checks each text colour against what it sits 
 | Save the theme you're editing | Type a name in **Name** and select **Save**, or press <kbd>Enter</kbd>. A new name adds the theme to the list. |
 | Update a saved theme | Save it under the same name. A message says **Updated**, and **Undo** brings back the earlier version, which is also in the Recycle Bin. |
 | Import a theme file | Select **Import…** and choose the file. |
-| Share or back up a theme | Under **Share**, select **Export…** beside **Theme file**. It saves one file with the theme's pictures and videos inside. |
+| Share or back up a theme | Select **Export…** beside **Import…**. It saves one file with the theme's pictures, videos and effects inside. |
 | See the theme files | Select **Open themes folder**. Theme files you put in this folder yourself show in the list too. |
 | Find a theme | Type in the search box above the list. It shows once you have more than one theme. |
 | Remove a theme | Select the bin beside it. Its file goes to the Recycle Bin. The theme you're using stays as it is. |
@@ -207,7 +236,7 @@ Each community theme's page says which font it uses, and links to a free downloa
 Anyone can share a theme. Only using one needs Pathbeam Pro.
 
 1. Make your theme in **Settings → Appearance → Custom**.
-2. Select **Export…** beside **Theme file**.
+2. Select **Export…** beside **Import…** in My themes.
 3. Take a screenshot of the search window with something typed in it, cropped to the window, as a PNG.
 4. Add a folder for your theme to the repository, with the exported file, the screenshot and a short description, and open a pull request. You can do all of it on GitHub's website.
 
@@ -223,7 +252,9 @@ A theme made by a newer version of Pathbeam may use things this version doesn't 
 
 ## Switch themes from search
 
-Type `> theme` in search to list the themes: Pathbeam's own, your custom theme and My themes. Type a theme's name to find it, such as `> dark` or `> forge`. Press <kbd>Enter</kbd> and Pathbeam uses it at once and keeps it. Search stays open, so you can see it.
+Type `> theme` in search to list the themes: Pathbeam's own, your custom theme and My themes. Type a theme's name to find it, such as `> dark` or `> forge`.
+
+Move through the list with <kbd>↓</kbd> and <kbd>↑</kbd>, and each theme shows as you reach it. Press <kbd>Enter</kbd> to keep the one shown. Search stays open, so you can see it. To go back to the theme you had, move away from the themes or close search.
 
 - The theme you're using is marked **In use**.
 - Pro themes and custom themes are listed without Pro too, but choosing one says it needs Pathbeam Pro.
@@ -238,7 +269,7 @@ See [Commands, windows and themes](../search/commands-and-windows.md) for more y
 
 ## Themes made by an assistant
 
-An AI assistant connected to Pathbeam can make a theme for you from a description, pictures and videos included. It goes into My themes and opens in this editor for you to look at. [AI assistants (MCP)](../advanced/ai-assistants.md#themes-made-by-an-assistant) explains how.
+An AI assistant connected to Pathbeam can make a theme for you from a description, pictures, videos and effects included. It goes into My themes and opens in Settings, or in the Theme editor if it's open, for you to look at. [AI assistants (MCP)](../advanced/ai-assistants.md#themes-made-by-an-assistant) explains how.
 
 ---
 

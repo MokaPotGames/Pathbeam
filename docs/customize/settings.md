@@ -24,7 +24,7 @@ The sidebar lists the pages. **File Search** to **AI** are grouped under **Searc
 | Page | What's on it | More |
 |---|---|---|
 | **General** | Language, where search opens, the Windows key, where Pathbeam works in Windows, administrator apps, gaming mode, the notification area icon, quitting, and starting at sign-in | [Below](#general) |
-| **Appearance** | Themes, the glass backdrop and animations. The Pearl, Ocean, Rose, Midnight and Custom themes are [★ Pathbeam Pro](../pro/pathbeam-pro.md). | [Themes](themes.md) |
+| **Appearance** | Themes, the glass backdrop, animations, and the Theme editor for your own themes. The Pearl, Ocean, Rose, Midnight and Custom themes are [★ Pathbeam Pro](../pro/pathbeam-pro.md). | [Themes](themes.md) |
 | **Shortcuts** | Every shortcut and gesture | [Keyboard shortcuts](../getting-started/keyboard-shortcuts.md) |
 | **File Search** | Tabs for **Index** (the places Pathbeam searches, and browser bookmarks), **Priorities**, **Saved searches** and **Inside files** | [What Pathbeam searches](search-locations.md), [Search inside files](../search/inside-files.md), [Recent and saved searches](../search/recent-and-saved.md) |
 | **Filters** | Tabs for **Your filters**, **Kinds of file** and **All filters** | [Filters and search syntax](../search/filters.md) |
@@ -32,10 +32,10 @@ The sidebar lists the pages. **File Search** to **AI** are grouped under **Searc
 | **Tags** | Your tags, and everything you've tagged | [Tags and colours](../search/tags-and-colours.md) |
 | **Commands** | Built-in commands and your own | [Custom commands](commands.md) |
 | **Web Search** | Keywords that search a website, such as `g` for Google | [Web search providers](web-search.md) |
-| **AI** | Plain-language searches, where the AI model runs, and AI assistants | [Search in plain language](../search/plain-language.md), [AI assistants (MCP)](../advanced/ai-assistants.md) |
+| **AI** | Plain-language searches, where the AI model runs, AI assistants, and which apps may connect | [Search in plain language](../search/plain-language.md), [AI assistants (MCP)](../advanced/ai-assistants.md) |
 | **Menu** | What the folder menu shows, and in what order | [The folder menu](../windows/folder-menu.md) |
 | **Integration** | **Integrated apps**, such as Directory Opus, Total Commander, XYplorer, Files and WinSCP, and **Game engines**: Unity, Godot and Unreal Engine. Both are [★ Pathbeam Pro](../pro/pathbeam-pro.md). | [File managers](../pro/file-managers.md), [Game engines](../pro/game-engines.md) |
-| **About** | Your version, Pathbeam Pro, the welcome tour, problem reports, privacy and credits | [Pathbeam Pro](../pro/pathbeam-pro.md), [Troubleshooting](../help/troubleshooting.md), [Privacy and your data](../help/privacy.md) |
+| **About** | Your version, updates, Pathbeam Pro, the welcome tour, problem reports, privacy and credits | [Install, update and uninstall](../getting-started/install.md#update-pathbeam), [Pathbeam Pro](../pro/pathbeam-pro.md), [Troubleshooting](../help/troubleshooting.md), [Privacy and your data](../help/privacy.md) |
 
 ## Find a setting
 

@@ -7,7 +7,7 @@ Pathbeam is free. Pathbeam Pro is a one-time purchase that adds more themes, wor
 | ★ Pathbeam Pro | What you get | Where |
 |---|---|---|
 | Pro themes | The Pearl, Ocean, Rose and Midnight themes. | **Settings → Appearance** |
-| Custom themes | Your own colours, font, text size, corners and spacing, and a picture or looping video behind the search window, quick actions and the folder menu. Keep your themes in **My themes**, and use themes other people share. See [Themes](../customize/themes.md). | **Settings → Appearance → Custom** |
+| Custom themes | Make your own in the Theme editor: colours, font and layout, a picture or looping video behind the search window, quick actions and the folder menu, frames, glows and effects you write. Keep your themes in **My themes**, and use themes other people share. See [Themes](../customize/themes.md). | **Settings → Appearance → Custom** |
 | File managers | Directory Opus, Total Commander, XYplorer, Files and WinSCP work with Pathbeam much as File Explorer does, and folders can open in your file manager instead of File Explorer. See [File managers](file-managers.md). | **Settings → Integration → Integrated apps** |
 | Game engines | Pathbeam works inside the Unity, Godot and Unreal Engine editors. These are marked Experimental. See [Game engines](game-engines.md). | **Settings → Integration → Game engines** |
 | Commercial use | Using Pathbeam within a business or for paid work. | |

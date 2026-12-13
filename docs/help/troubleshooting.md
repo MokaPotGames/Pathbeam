@@ -94,7 +94,7 @@ See [Search in plain language](../search/plain-language.md).
 
 ## Inside files seems incomplete
 
-- **It's off until you turn it on.** Turn on **Read inside files** in **Settings → File Search → Inside files**.
+- **It may be off.** It's on for new installs, but stays off if you turned it off before. Turn on **Read inside files** in **Settings → File Search → Inside files**.
 - **It only reads the folders you choose.** Look at **Folders read** on the same tab: Documents, Desktop, Downloads, Pictures, Videos and Music to start with. Use **Add folder** for more.
 - **It's still reading.** Pathbeam reads in the background at the lowest priority, so it can take a while. The tab shows **Reading … of … files…**, then **Up to date** when it's done. Pictures come last. It looks for new and changed files every ten minutes, and pauses in gaming mode.
 - **The file type isn't read.** Pathbeam reads:

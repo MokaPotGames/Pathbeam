@@ -22,7 +22,7 @@ Pathbeam itself is installed in `%LOCALAPPDATA%\Programs\Pathbeam`, just for you
 
 ## No telemetry, and no network requests of its own
 
-Pathbeam sends nothing anywhere. There are no usage statistics, no crash uploads and no account, and it doesn't check for updates. **Settings → About → Privacy** says it in one line: "Everything stays on your PC: no account, no telemetry, and no internet needed."
+Pathbeam sends nothing anywhere. There are no usage statistics, no crash uploads and no account. Pathbeam never goes online on its own, only when you click **Check for updates** or **Update**. **Settings → About → Privacy** says it in one line: "Everything stays on your PC: no account, no telemetry, and no internet needed."
 
 Pathbeam only reaches beyond your PC when you ask it to:
 
@@ -30,6 +30,8 @@ Pathbeam only reaches beyond your PC when you ask it to:
 |---|---|
 | Open a web address, a bookmark or a web search (`?` or a provider keyword such as `g`) from search | Your browser opens it. Nothing opens until you press <kbd>Enter</kbd>. See [Apps, bookmarks and the web](../search/apps-bookmarks-web.md). |
 | Select **Get themes**, or run the Get themes command | Your browser opens the community themes on GitHub. |
+| Select **Check for updates** in **Settings → About**, or type `> update` | Pathbeam asks the way you chose for its newest version: it reads Pathbeam's latest release, or its Scoop manifest, on GitHub, or runs winget or Chocolatey to ask. Nothing about you is sent. See [Update Pathbeam](../getting-started/install.md#update-pathbeam). |
+| Select **Update** in **Settings → About** | The update runs in a PowerShell window you can watch, the same way you installed Pathbeam, or your browser opens the releases page on GitHub. |
 | Select **Buy Pro** or **Activate** in **Settings → About** | Your browser opens pathbeam.app. Nothing about you is added to the address. See [Activating Pathbeam Pro](#activating-pathbeam-pro). |
 | Select **Email report** or **Send email** in **Settings → About** | Your email app opens a message. You decide whether to send it. |
 | Add a network folder to [your search locations](../customize/search-locations.md) | Pathbeam reads that folder over your network, as File Explorer does. |
