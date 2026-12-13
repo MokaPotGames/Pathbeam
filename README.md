@@ -55,7 +55,7 @@ Each of these installs the same `Pathbeam.exe` from these releases, checked agai
 Yes, for personal, non-commercial use. Commercial use, including use within a business or for paid work, needs a [Pathbeam Pro](https://pathbeam.app/pro/) licence for each user.
 
 **Does it send anything over the internet?**
-No. Pathbeam makes no network requests. Its index and settings stay on your PC, in `%LOCALAPPDATA%\Pathbeam`, and the AI model runs offline.
+Only when you ask it to update. Pathbeam never goes online on its own: it connects only when you click **Check for updates** or **Update**, to look for or fetch a newer version, the same way you installed Pathbeam. Your files, index and settings never leave your PC: they stay in `%LOCALAPPDATA%\Pathbeam`, and the AI model runs offline.
 
 **Does it need administrator rights?**
 No. It installs just for you, with no service and no shell extension.
