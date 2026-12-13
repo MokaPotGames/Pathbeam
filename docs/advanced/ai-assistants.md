@@ -122,6 +122,11 @@ The first time an app connects, Pathbeam asks you first: "*App* wants to use Pat
 - Pathbeam remembers your answer, even when the app updates. If an app asks several things at once, you're asked once.
 - **Settings → AI → Connected apps** lists every app that has connected, and when it last did. Switch one off to stop it, or select **Forget** to be asked about it again next time.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/dark/settings-ai-connected.webp">
+  <img src="../images/light/settings-ai-connected.webp" alt="Settings → AI → Connected apps, with Claude and Codex allowed and Cursor switched off" width="1156">
+</picture>
+
 ## You're asked before anything changes
 
 When an assistant asks to change a setting, or to add, change or remove a filter, Pathbeam first checks the change by the same rules as Settings. If something's wrong, it explains to the assistant without bothering you. Then a window opens:
