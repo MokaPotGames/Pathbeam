@@ -80,6 +80,7 @@ Type the start of a name and press <kbd>Tab</kbd>. Pathbeam finishes it from the
 - Press <kbd>Tab</kbd> again to go through the other names, and <kbd>Shift</kbd>+<kbd>Tab</kbd> to go back.
 - Press <kbd>Enter</kbd> or <kbd>→</kbd> to take the name shown.
 - After a folder's name, type <kbd>\</kbd> or <kbd>/</kbd> to go into it. The next <kbd>Tab</kbd> lists what's inside.
+- Start with a drive, such as `C:\Us` or `D:/Projects/`, to finish a full path from what's on the drive, even in folders Pathbeam doesn't search. The path stays as you typed it, and search shows just what it names.
 - Press <kbd>Esc</kbd>, or keep typing, to leave the name as you typed it.
 
 While Pathbeam builds its index for the first time, results appear as it scans each location. By default it searches every drive on your PC: see [What Pathbeam searches](../customize/search-locations.md).
@@ -137,7 +138,7 @@ Once there are results, the bottom of the search window shows:
 
 - **How many items:** all of them with nothing typed ("3,692,652 items"), or how many match what you typed and the tab you chose ("1,204 of 3,692,652 items"). It counts every match, not only the ones shown.
 - **Messages,** such as gaming mode turning on, in the same place.
-- **Keys:** <kbd>↑</kbd> <kbd>↓</kbd> **Navigate**, <kbd>Enter</kbd> **Open**, <kbd>Ctrl</kbd>+<kbd>Enter</kbd> **Show in folder**, <kbd>Esc</kbd> **Hide**, <kbd>Tab</kbd> **Tabs** in enlarged search, and <kbd>/</kbd> **Filters**. They show your own keys if you change them. Those that don't fit are left out.
+- **Keys:** <kbd>↑</kbd> <kbd>↓</kbd> **Navigate**, <kbd>Enter</kbd> **Open**, <kbd>Ctrl</kbd>+<kbd>Enter</kbd> **Show in folder**, <kbd>Esc</kbd> **Hide**, <kbd>Ctrl</kbd>+<kbd>Tab</kbd> **Tabs** in enlarged search, and <kbd>/</kbd> **Filters**. They show your own keys if you change them. Those that don't fit are left out.
 
 ## Close search
 

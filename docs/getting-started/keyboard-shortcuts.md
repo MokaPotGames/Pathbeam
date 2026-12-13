@@ -29,7 +29,7 @@ Your own commands can have shortcuts too. See [Custom commands](../customize/com
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> | Save what's typed as a named search. See [Recent and saved searches](../search/recent-and-saved.md). |
 | <kbd>Ctrl</kbd>+<kbd>F</kbd> | Go to the search box and select its text, ready to type over. |
 | <kbd>Backspace</kbd> | Go back to the search box from the results or buttons, keeping what you typed. |
-| <kbd>Tab</kbd> | Finish the name you're typing from your files, folders and apps. See [Finish names with Tab](first-search.md#finish-names-with-tab). With nothing to finish, it moves to the next button. |
+| <kbd>Tab</kbd> | Finish the name or full path you're typing from your files, folders and apps. See [Finish names with Tab](first-search.md#finish-names-with-tab). With nothing to finish, it moves to the next button. |
 | <kbd>Ctrl</kbd>+<kbd>Tab</kbd> / <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd> | In enlarged search, move to the next or previous tab. |
 | <kbd>/</kbd> | List every filter to choose from. See [Filters and search syntax](../search/filters.md). |
 | <kbd>Esc</kbd> | Hide search. Pathbeam keeps running. |
