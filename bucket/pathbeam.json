@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Search your PC, apps and the web from one box.",
   "homepage": "https://pathbeam.app",
   "license": {
@@ -9,13 +9,13 @@
   "notes": "Pathbeam installs itself in %LOCALAPPDATA%\\Programs\\Pathbeam and starts when you sign in. Its settings stay when you uninstall it.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/MokaPotGames/Pathbeam/releases/download/v1.1.0/Pathbeam.exe",
-      "hash": "446a662fdda82e7bcf4f08dc4501683eb9872ff2224f77993542c41bbdef06dc"
+      "url": "https://github.com/MokaPotGames/Pathbeam/releases/download/v1.2.0/Pathbeam.exe",
+      "hash": "002c08e3fb429dc823f245e1621fa6fd559fc8f49d6624b47e36fea2b699288a"
     }
   },
   "installer": {
     "script": [
-      "$process = [Diagnostics.Process]::Start(\"$dir\\Pathbeam.exe\", '--install --silent')",
+      "$process = [Diagnostics.Process]::Start(\"$dir\\Pathbeam.exe\", '--install --silent --from scoop')",
       "$process.WaitForExit()",
       "switch ($process.ExitCode) {",
       "    0 { }",

@@ -17,10 +17,10 @@ try {
 $packageArgs = @{
     packageName    = $env:ChocolateyPackageName
     fileType       = 'exe'
-    url64bit       = 'https://github.com/MokaPotGames/Pathbeam/releases/download/v1.1.0/Pathbeam.exe'
-    checksum64     = '446A662FDDA82E7BCF4F08DC4501683EB9872FF2224F77993542C41BBDEF06DC'
+    url64bit       = 'https://github.com/MokaPotGames/Pathbeam/releases/download/v1.2.0/Pathbeam.exe'
+    checksum64     = '002C08E3FB429DC823F245E1621FA6FD559FC8F49D6624B47E36FEA2B699288A'
     checksumType64 = 'sha256'
-    silentArgs     = '--install --silent'
+    silentArgs     = '--install --silent --from chocolatey'
     validExitCodes = @(0, 3)
     softwareName   = 'Pathbeam'
 }
