@@ -10,22 +10,30 @@ or changed. With options:
 
     & ([scriptblock]::Create((irm https://pathbeam.app/install.ps1))) -Silent
     & ([scriptblock]::Create((irm https://pathbeam.app/install.ps1))) -Version 1.0.0
-    & ([scriptblock]::Create((irm https://pathbeam.app/install.ps1))) -Lite
+    & ([scriptblock]::Create((irm https://pathbeam.app/install.ps1))) --lite
 
     -Silent    no window at all; Pathbeam starts when you next sign in
     -Version   a particular release instead of the latest
-    -Lite      Pathbeam Lite, without the on-device AI models (from 1.2.1); either replaces the
-               other and keeps its settings
+    --lite     Pathbeam Lite, without the on-device AI models (from 1.2.1); either replaces the
+               other and keeps its settings. -Lite works too.
 
 Windows PowerShell 5.1 and PowerShell 7 both run it. Keep it ASCII.
 #>
+# Options by name only, so --lite (which PowerShell reads as a plain word) isn't taken for a version.
+[CmdletBinding(PositionalBinding = $false)]
 param(
     [switch]$Silent,
     [string]$Version,
     [switch]$Lite,
     # Where the releases are listed: GitHub's API for Pathbeam's releases (tests use a local copy).
-    [string]$Releases = 'https://api.github.com/repos/MokaPotGames/Pathbeam/releases'
+    [string]$Releases = 'https://api.github.com/repos/MokaPotGames/Pathbeam/releases',
+    # --lite, as installers usually spell it. Anything else is a mistake to point out.
+    [Parameter(ValueFromRemainingArguments = $true)][string[]]$Words
 )
+foreach ($word in @($Words)) {
+    if ($word -eq '--lite') { $Lite = [switch]::new($true) }
+    elseif ($word) { throw "Unknown option: $word. The options are -Silent, -Version <version> and --lite." }
+}
 
 function Install-Pathbeam([switch]$Silent, [string]$Version, [switch]$Lite, [string]$Releases) {
     $ErrorActionPreference = 'Stop'
@@ -43,7 +51,10 @@ function Install-Pathbeam([switch]$Silent, [string]$Version, [switch]$Lite, [str
     $name = if ($Lite) { 'Pathbeam-Lite.exe' } else { 'Pathbeam.exe' }
     $exeAsset = @($release.assets | Where-Object { $_.name -eq $name })[0]
     $sumAsset = @($release.assets | Where-Object { $_.name -eq "$name.sha256" })[0]
-    if (-not $exeAsset -or -not $sumAsset) { throw "Release $($release.tag_name) has no $name with its SHA-256. Download it from https://pathbeam.app instead." }
+    if (-not $exeAsset -or -not $sumAsset) {
+        if ($Lite) { throw "Release $($release.tag_name) has no Pathbeam Lite, which comes with 1.2.1 and later. Add -Version with one of those, or leave out --lite for the full Pathbeam." }
+        throw "Release $($release.tag_name) has no $name with its SHA-256. Download it from https://pathbeam.app instead."
+    }
 
     $folder = Join-Path ([IO.Path]::GetTempPath()) ('Pathbeam-install-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
     New-Item -ItemType Directory -Path $folder -Force | Out-Null
