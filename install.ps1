@@ -3,27 +3,31 @@ Installs Pathbeam from its latest GitHub release:
 
     irm https://pathbeam.app/install.ps1 | iex
 
-It downloads Pathbeam.exe, checks it against the SHA-256 published with the release, and runs
+It downloads Pathbeam.exe (or Pathbeam-Lite.exe), checks it against the SHA-256 published with the release, and runs
 it with --install, which shows its progress, installs it for this Windows account (or updates
 the Pathbeam already installed, keeping its settings) and starts it. Nothing else is downloaded
 or changed. With options:
 
     & ([scriptblock]::Create((irm https://pathbeam.app/install.ps1))) -Silent
     & ([scriptblock]::Create((irm https://pathbeam.app/install.ps1))) -Version 1.0.0
+    & ([scriptblock]::Create((irm https://pathbeam.app/install.ps1))) -Lite
 
     -Silent    no window at all; Pathbeam starts when you next sign in
     -Version   a particular release instead of the latest
+    -Lite      Pathbeam Lite, without the on-device AI models (from 1.2.1); either replaces the
+               other and keeps its settings
 
 Windows PowerShell 5.1 and PowerShell 7 both run it. Keep it ASCII.
 #>
 param(
     [switch]$Silent,
     [string]$Version,
+    [switch]$Lite,
     # Where the releases are listed: GitHub's API for Pathbeam's releases (tests use a local copy).
     [string]$Releases = 'https://api.github.com/repos/MokaPotGames/Pathbeam/releases'
 )
 
-function Install-Pathbeam([switch]$Silent, [string]$Version, [string]$Releases) {
+function Install-Pathbeam([switch]$Silent, [string]$Version, [switch]$Lite, [string]$Releases) {
     $ErrorActionPreference = 'Stop'
     # Windows PowerShell draws a progress bar for every downloaded block, which makes downloads crawl.
     $ProgressPreference = 'SilentlyContinue'
@@ -36,22 +40,23 @@ function Install-Pathbeam([switch]$Silent, [string]$Version, [string]$Releases) 
     Write-Host 'Finding Pathbeam''s release...'
     try { $release = Invoke-RestMethod -Uri "$Releases/$which" -Headers $headers -UseBasicParsing }
     catch { throw "Couldn't read Pathbeam's releases from GitHub ($($_.Exception.Message)). Download it from https://pathbeam.app instead." }
-    $exeAsset = @($release.assets | Where-Object { $_.name -eq 'Pathbeam.exe' })[0]
-    $sumAsset = @($release.assets | Where-Object { $_.name -eq 'Pathbeam.exe.sha256' })[0]
-    if (-not $exeAsset -or -not $sumAsset) { throw "Release $($release.tag_name) has no Pathbeam.exe with its SHA-256. Download it from https://pathbeam.app instead." }
+    $name = if ($Lite) { 'Pathbeam-Lite.exe' } else { 'Pathbeam.exe' }
+    $exeAsset = @($release.assets | Where-Object { $_.name -eq $name })[0]
+    $sumAsset = @($release.assets | Where-Object { $_.name -eq "$name.sha256" })[0]
+    if (-not $exeAsset -or -not $sumAsset) { throw "Release $($release.tag_name) has no $name with its SHA-256. Download it from https://pathbeam.app instead." }
 
     $folder = Join-Path ([IO.Path]::GetTempPath()) ('Pathbeam-install-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
     New-Item -ItemType Directory -Path $folder -Force | Out-Null
     try {
-        $exe = Join-Path $folder 'Pathbeam.exe'
-        Write-Host ("Downloading Pathbeam {0} ({1:N0} MB)..." -f $release.tag_name.TrimStart('v'), ($exeAsset.size / 1MB))
+        $exe = Join-Path $folder $name
+        Write-Host ("Downloading Pathbeam{0} {1} ({2:N0} MB)..." -f $(if ($Lite) { ' Lite' } else { '' }), $release.tag_name.TrimStart('v'), ($exeAsset.size / 1MB))
         Invoke-WebRequest -Uri $exeAsset.browser_download_url -OutFile $exe -Headers @{ 'User-Agent' = 'Pathbeam-installer' } -UseBasicParsing
         # Saved and read as a file: GitHub serves every asset as binary, which Invoke-WebRequest
         # would hand back as bytes rather than text.
-        $sumFile = Join-Path $folder 'Pathbeam.exe.sha256'
+        $sumFile = Join-Path $folder "$name.sha256"
         Invoke-WebRequest -Uri $sumAsset.browser_download_url -OutFile $sumFile -Headers @{ 'User-Agent' = 'Pathbeam-installer' } -UseBasicParsing
         $published = [IO.File]::ReadAllText($sumFile)
-        # "<hash>  Pathbeam.exe", or the hash alone. GitHub's own record of the file, when it lists one, must agree too.
+        # "<hash>  Pathbeam.exe" (or Pathbeam-Lite.exe), or the hash alone. GitHub's own record of the file, when it lists one, must agree too.
         $expected = ($published.Trim() -split '\s+')[0].ToLowerInvariant()
         $actual = (Get-FileHash -Path $exe -Algorithm SHA256).Hash.ToLowerInvariant()
         $github = if ($exeAsset.digest -match '^sha256:([0-9a-fA-F]{64})$') { $Matches[1].ToLowerInvariant() } else { $actual }
@@ -84,5 +89,5 @@ function Install-Pathbeam([switch]$Silent, [string]$Version, [string]$Releases) 
 
 # A function, so its variables don't stay behind in the PowerShell window it was pasted into;
 # the function itself goes once it's done.
-try { Install-Pathbeam -Silent:$Silent -Version $Version -Releases $Releases }
+try { Install-Pathbeam -Silent:$Silent -Version $Version -Lite:$Lite -Releases $Releases }
 finally { Remove-Item -Path Function:\Install-Pathbeam -ErrorAction SilentlyContinue }
